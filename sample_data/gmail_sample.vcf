@@ -1,0 +1,44 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Alice Johnson
+N:Johnson;Alice;;;
+EMAIL;TYPE=WORK:alice.johnson@company.com
+EMAIL;TYPE=HOME:alice.j@gmail.com
+TEL;TYPE=MOBILE:+1 415 555 0101
+TEL;TYPE=WORK:+1 415 555 0200
+ORG:Acme Corp
+TITLE:Engineering Manager
+ADR;TYPE=HOME:;;123 Main St;San Francisco;CA;94102;USA
+NOTE:Met at conference 2023
+BDAY:1985-03-15
+URL:https://linkedin.com/in/alicejohnson
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+FN:Bob Smith
+N:Smith;Bob;;;
+EMAIL;TYPE=WORK:bob.smith@example.com
+TEL;TYPE=MOBILE:+1 650 555 0102
+ORG:Tech Startup Inc
+TITLE:CTO
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+FN:Carol Williams
+N:Williams;Carol;;;
+EMAIL;TYPE=HOME:carol.w@gmail.com
+EMAIL;TYPE=WORK:cwilliams@bigcorp.com
+TEL;TYPE=HOME:+1 212 555 0103
+ADR;TYPE=HOME:;;456 Park Ave;New York;NY;10022;USA
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+FN:David Lee
+N:Lee;David;;;
+EMAIL;TYPE=WORK:d.lee@startup.io
+TEL;TYPE=MOBILE:+1 310 555 0104
+ORG:Startup IO
+END:VCARD

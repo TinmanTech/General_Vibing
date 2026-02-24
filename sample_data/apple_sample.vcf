@@ -1,0 +1,43 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//macOS 14.0//EN
+FN:Alice Johnson
+N:Johnson;Alice;;;
+EMAIL;type=WORK;type=pref:alice.johnson@company.com
+EMAIL;type=HOME:alice.personal@icloud.com
+TEL;type=CELL;type=pref:+14155550101
+TEL;type=WORK:+14155550200
+ORG:Acme Corp
+TITLE:Engineering Manager
+ADR;type=HOME;type=pref:;;123 Main St;San Francisco;CA;94102;United States
+BDAY:1985-03-15
+URL;type=pref:https://linkedin.com/in/alicejohnson
+X-SOCIALPROFILE;type=twitter:alicejohnson
+NOTE:Met at conference 2023\nGreat contact for intro to Acme
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//macOS 14.0//EN
+FN:Bob Smith
+N:Smith;Robert;;;
+NICKNAME:Bob
+EMAIL;type=WORK;type=pref:bob.smith@example.com
+EMAIL;type=HOME:robertsmith@icloud.com
+TEL;type=CELL;type=pref:+16505550102
+TEL;type=HOME:+16505550999
+ORG:Tech Startup Inc
+TITLE:Chief Technology Officer
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//macOS 14.0//EN
+FN:Frank Chen
+N:Chen;Frank;;;
+EMAIL;type=HOME;type=pref:frank.chen@gmail.com
+TEL;type=CELL;type=pref:+14085550106
+ORG:Freelance
+TITLE:Software Consultant
+URL;type=pref:https://frankchen.dev
+END:VCARD
