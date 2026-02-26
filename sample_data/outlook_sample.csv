@@ -1,0 +1,5 @@
+First Name,Middle Name,Last Name,Title,Suffix,Nickname,E-mail Address,E-mail 2 Address,E-mail 3 Address,Mobile Phone,Home Phone,Business Phone,Home Fax,Business Fax,Company,Job Title,Department,Home Street,Home City,Home State,Home Postal Code,Home Country/Region,Business Street,Business City,Business State,Business Postal Code,Business Country/Region,Notes,Birthday,Web Page
+Alice,,,,,,"alice.johnson@company.com","alice.j@gmail.com","",+14155550101,,+14155550200,,,"Acme Corp","Engineering Manager",Engineering,"123 Main St","San Francisco",CA,94102,USA,,,,,,"Met at conference 2023",1985-03-15,https://linkedin.com/in/alicejohnson
+Robert,,Smith,,,,bob.smith@example.com,,,,+16505550102,,,,Tech Startup Inc,CTO,,,,,,,,,,,,,
+Carol,,Williams,,,,cwilliams@bigcorp.com,carol.w@gmail.com,,,,+12125550103,,,BigCorp,Senior Director,Marketing,"456 Park Ave","New York",NY,10022,USA,,,,,,,,
+Eve,,Martinez,,,,eve.martinez@design.co,,,,+17025550105,,,,"Creative Studio","Lead Designer",,,,,,,,,,,,,

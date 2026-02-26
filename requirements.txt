@@ -1,0 +1,14 @@
+# Core parsing
+vobject>=0.9.6          # vCard (.vcf) parsing and generation
+
+# Fuzzy name matching for deduplication
+rapidfuzz>=3.0.0        # fast Levenshtein / token-sort ratio
+
+# Phone number normalisation (E.164)
+phonenumbers>=8.13.0
+
+# CLI framework
+click>=8.1.0
+
+# Rich terminal output (tables, panels, progress bars)
+rich>=13.0.0
